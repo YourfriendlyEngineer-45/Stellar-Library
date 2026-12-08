@@ -3,8 +3,23 @@
   <groupId>com.stellar</groupId>
   <artifactId>stellar-library</artifactId>
   <version>2.0.0</version>
+  <name>Stellar Library</name>
+  <description>One library. JVM + LLVM. GC + Manual + Arena. Real.</description>
+  <url>https://github.com/YourfriendlyEngineer-45/Stellar-Library</url>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://github.com/YourfriendlyEngineer-45/Stellar-Library/blob/main/LICENSE</url>
+    </license>
+  </licenses>
   <properties>
-    <maven.compiler.source>21</maven.compiler.source>
-    <maven.compiler.target>21</maven.compiler.target>
+    <maven.compiler.source>22</maven.compiler.source>
+    <maven.compiler.target>22</maven.compiler.target>
   </properties>
+  <distributionManagement>
+    <repository>
+      <id>【entity-github¦canonical_name=GitHub】</id>
+      <url>https://maven.pkg.github.com/YourfriendlyEngineer-45/Stellar-Library</url>
+    </repository>
+  </distributionManagement>
 </project>
