@@ -5,5 +5,6 @@ public class Test {
         Manual.run(() -> System.out.println("Hello from Manual"));
         Arena.run(() -> System.out.println("Hello from Arena"));
         GC.run(() -> System.out.println("Hello from GC"));
+        Native.run();
     }
 }
