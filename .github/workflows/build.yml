@@ -10,8 +10,14 @@ jobs:
           java-version: '22'
           distribution: 'temurin'
       - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - run: mkdir -p bin
       - run: javac --enable-preview --release 22 -d bin src/stellar/*.java
       - run: java --enable-preview --enable-native-access=ALL-UNNAMED -cp bin stellar.Test || true
       - run: rustc --crate-type cdylib src/native/manual.rs -o libstellar_manual.so
       - run: ls -lh libstellar_manual.so
+      - run: npm install
+      - run: npm run build
+      - run: ls -lh dist/main.js
