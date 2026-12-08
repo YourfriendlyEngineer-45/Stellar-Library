@@ -1,25 +1,25 @@
 <!DOCTYPE html>
 <html>
 <head>
-<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
-<title>Stellar Library - v2.0.0</title>
-<style>body{font-family:'【entity-Inter¦canonical_name=Inter】',sans-serif}</style>
+<title>Stellar Library</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{font-family:system-ui;max-width:640px;margin:40px auto;padding:0 16px;line-height:1.6;color:#111}pre{background:#f5f5f5;padding:12px;overflow:auto}code{font-family:monospace}a{color:#111}</style>
 </head>
-<body class="bg-[#0a0a0b] text-white min-h-screen p-6 bg-[radial-gradient(ellipse_at_top,rgba(99,102,241,0.25),transparent_60%)]">
-<div class="max-w-3xl mx-auto">
-<p class="text-xs tracking-[0.3em] text-indigo-300 font-bold">STELLAR • V2.0.0 • REAL</p>
-<h1 class="text-6xl font-black tracking-tight mt-3 leading-[0.95]">One library.<br><span class="text-zinc-400">JVM + LLVM.</span></h1>
-<p class="text-lg text-zinc-400 mt-4 max-w-xl">GC + Manual + Arena. Real, not just print. Built by SLMs and DATs. For Java devs who want Rust power without learning Rust.</p>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-10">
-<div class="border border-white/10 bg-white/[0.03] hover:bg-white/[0.06] transition rounded-2xl p-5"><h2 class="font-bold">Open Core</h2><p class="text-zinc-400 text-sm mt-1">Free library, MIT, for everyone.</p></div>
-<div class="border border-white/10 bg-white/[0.03] hover:bg-white/[0.06] transition rounded-2xl p-5"><h2 class="font-bold">Enterprise</h2><p class="text-zinc-400 text-sm mt-1">Pro $99/mo, Enterprise $999/mo.</p></div>
-<div class="border border-white/10 bg-white/[0.03] hover:bg-white/[0.06] transition rounded-2xl p-5"><h2 class="font-bold">Academy</h2><p class="text-zinc-400 text-sm mt-1">Learn to become SLM or DAT.</p></div>
-<div class="border border-white/10 bg-white/[0.03] hover:bg-white/[0.06] transition rounded-2xl p-5"><h2 class="font-bold">Cloud</h2><p class="text-zinc-400 text-sm mt-1">Compile, Run, Scale. You just ship.</p></div>
-<div class="border border-white/10 bg-white/[0.03] hover:bg-white/[0.06] transition rounded-2xl p-5 sm:col-span-2"><h2 class="font-bold">Hardware</h2><p class="text-zinc-400 text-sm mt-1">Lockers, chips, terminals. JVM + LLVM on hardware.</p></div>
-</div>
-<a href="https://github.com/YourfriendlyEngineer-45/Stellar-Library" class="inline-block mt-8 bg-white text-black px-6 py-3 rounded-full font-bold hover:bg-zinc-200 transition">View on GitHub</a>
-<p class="text-xs text-zinc-600 mt-4">Stellar v2.0.0 • JVM + LLVM • Built by SLMs and DATs</p>
-</div>
+<body>
+<p><b>Stellar Library</b> - v2.0.0 - <a href="https://github.com/YourfriendlyEngineer-45/Stellar-Library">GitHub</a></p>
+<h1>Java devs can use Manual and Arena without learning Rust.</h1>
+<p>I built this in PRoot on my phone, in Parañaque, because I was tired of expensive devs. SLMs and DATs build it. Devs use it.</p>
+<h2>Real output, not mock</h2>
+<pre><code>[Stellar] Real Manual allocated 1024 bytes, stored: 99
+[Stellar] Real Manual freed manually.
+[Stellar] Real Arena allocated 1024 bytes, stored: 42
+[Stellar] Real Arena cleared.
+[Stellar] Real GC freed, GC handled it.</code></pre>
+<h2>Use it</h2>
+<pre><code>Manual.run(() -> System.out.println("Hello"));
+Arena.run(() -> System.out.println("Hello"));
+GC.run(() -> System.out.println("Hello"));</code></pre>
+<p>Free, MIT. Open Core, Enterprise, Academy, Cloud, Hardware - all in one repo.</p>
+<p>- Aeron Josh, YourfriendlyEngineer-45</p>
 </body>
 </html>
