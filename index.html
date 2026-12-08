@@ -4,19 +4,7 @@
 <title>Stellar Library - v2.0.0</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-body{font-family:'Inter',system-ui,sans-serif;max-width:680px;margin:0 auto;padding:48px 20px;line-height:1.65;color:#111;background:#fff}
-.top{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600}
-.top a{color:#111}
-h1{font-size:44px;line-height:1.05;letter-spacing:-0.02em;margin:32px 0 16px}
-.sub{font-size:18px;color:#555;margin:0 0 32px}
-h2{font-size:16px;margin:32px 0 8px}
-pre{background:#111;color:#f5f5f5;padding:16px;border-radius:12px;overflow:auto;font-size:13px;line-height:1.6}
-code{font-family:ui-monospace,monospace}
-.pill{display:inline-block;background:#f0f0f0;border-radius:999px;padding:6px 10px;font-size:12px;font-weight:600;margin-right:6px}
-hr{border:none;border-top:1px solid #eee;margin:32px 0}
-.footer{font-size:13px;color:#777}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="top"><span>Stellar Library • v2.0.0</span><a href="https://github.com/YourfriendlyEngineer-45/Stellar-Library">GitHub →</a></div>
@@ -24,16 +12,18 @@ hr{border:none;border-top:1px solid #eee;margin:32px 0}
 <p class="sub">I built this in PRoot on my phone, in Parañaque, because I was tired of expensive devs. SLMs and DATs build it. Devs use it.</p>
 <div><span class="pill">Open Core</span><span class="pill">Enterprise</span><span class="pill">Academy</span><span class="pill">Cloud</span><span class="pill">Hardware</span></div>
 <h2>Real output</h2>
-<pre><code>[Stellar] Real Manual allocated 1024 bytes, stored: 99
+<pre><code id="output">[Stellar] Real Manual allocated 1024 bytes, stored: 99
 [Stellar] Real Manual freed manually.
 [Stellar] Real Arena allocated 1024 bytes, stored: 42
 [Stellar] Real Arena cleared.
 [Stellar] Real GC freed, GC handled it.</code></pre>
+<button id="copyBtn">Copy output</button>
 <h2>Use it</h2>
 <pre><code>Manual.run(() -&gt; System.out.println("Hello"));
 Arena.run(() -&gt; System.out.println("Hello"));
 GC.run(() -&gt; System.out.println("Hello"));</code></pre>
 <hr>
 <p class="footer">Free, MIT. Built by Aeron Josh — YourfriendlyEngineer-45. Stellar v2.0.0 is JVM + LLVM, real, not just print.</p>
+<script src="main.js"></script>
 </body>
 </html>
